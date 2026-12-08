@@ -4,8 +4,9 @@ CS student from Presov, Slovakia; building stuff across the web, and.. real life
 
 ## 🔧 What I'm working on
 
-- **Homelab** - I host my own applications and random stuff at home
+- **Homelab** - I host my own applications and random stuff at home.
 - **Exam app for students - Notely** - **_WEBSITE WIP_**
+- **F1 27** - Arcade style racing game as my midterm project.
 
 ## 🛠️ Stack
 
